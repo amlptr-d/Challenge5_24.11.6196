@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: sans-serif;
+}
+
+.container {
+    display: flex;
+    background-color: rgb(67 174 213) ;
+    height: 45vh;
+    padding-left: 20px;
+    margin-bottom: 2px;
+
+
+    /* masukin gambar*/
+    background-image: url('laptop.jpg');
+    background-repeat: no-repeat;
+    background-size: 50%;
+    background-position: 30% center;
+    color: white;    
+}
+
+.text {
+    display: flex;
+    flex-direction: column;/*agar web dan dev bertumpuk kayak kolom*/
+    justify-content: center; /* Menengah kan secara vertikal */
+    align-items: center; /*Mendorong isi teks ke tengah satu sama yg lain*/
+    margin-left: auto; /*Mendorong seluruh kotak div ke ujung kanan*/
+    padding-right: 125px; /*Jarak dari pinggir kanan layar*/  
+}
+
+.web_icons {
+    display: flex;
+    align-items: center;
+    gap: 0px;   
+}
+
+.ukuran {
+    width: 200px; /*ukuran besar kecil*/
+    height: auto; /*menyesuaikan otomatis*/
+    margin-left: -15px; /*menarik ke webnya*/
+}
+
+.orange {
+    color: rgb(233, 200, 37);
+    font-size: 50px;   
+}
+
+.white {
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.abu {
+    display: flex;
+    background-color: rgb(175, 167, 167);
+    height: 30px;
+    justify-content: flex-end;
+    align-items: center;
+    color:white;
+    padding: 0 20px;
+    line-height: 0px;
+}
+
+.abu ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.abu ul li {
+    margin-left: 15px;
+    font-weight:bold;    
+} 
+
+.utama {
+    display:flex;
+    width: 100%; 
+    height: 44vh;
+    margin-bottom: 0px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.kotaktosca {
+    display: flex;
+    flex-direction: column;
+    background-color: #86e1d8;
+    padding: 35px;
+    width: 40%;
+    box-sizing: border-box;
+    align-items: flex-start;        
+}
+
+.biodata {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.foto {
+    width: 100px;
+    height: auto;
+    max-width: 100%;
+    margin-top: 1px;
+    margin-bottom: 1px; 
+}
+
+.nama {
+    margin-top: 10px;
+    margin-bottom: 0;
+    line-height: 1.3; /*jarak antar baris*/
+    font-size: 14px;
+    text-align: justify;   
+}
+
+.kotakputih {
+    flex-direction: column;
+    background-color: #ffffff;
+    padding: 35px;
+    width: 60%;   
+}
+
+.pk {
+    margin-top: 0;
+}
+
+.kotakputih table {
+    border-collapse: collapse; /*garis antar cell menyatu*/
+    background-color: #86e1d8 ;
+    width: 75%;
+    margin-top: 10px
+}
+
+.kotakputih th, .kotakputih td{
+    background-color: #86e1d8;
+    border: 1px solid white;
+    padding: 2px 2px;
+    text-align: left;     
+}
+
+.footerabu {
+    display: flex;
+    background-color: rgb(175, 167, 167);
+    color:black;
+    height: 40px;
+    padding-left: 20px;
+    align-items: center;
+    justify-content: center;
+    line-height: normal;
+    margin: 0;   
+}
+
+
+
+
+
+
+
+
+
